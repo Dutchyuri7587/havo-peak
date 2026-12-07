@@ -24,7 +24,14 @@ if acceptkey
 				case 1: //settings
 					menu_level = 1;
 				break;
-				case 2: //quit
+				case 2: //map
+					menu_level = 2;
+					instance_create_depth(
+					(camera_get_view_x(view_camera[0])+camera_get_view_width(view_camera[0])/2),
+					(camera_get_view_y(view_camera[0]) + camera_get_view_height(view_camera[0])/2),
+					-999, O_map_test);
+				break;
+				case 3: //quit
 					game_end();
 				break;
 			}
@@ -43,6 +50,15 @@ if acceptkey
 				break;
 				case 3:
 					menu_level = 0;
+				break;
+			}
+		break;
+		case 2:
+			switch(position)
+			{
+				case 0:
+					menu_level = 0;
+					
 				break;
 			}
 		break;
