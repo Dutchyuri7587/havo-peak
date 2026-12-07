@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_player_small",
-    "path":"sprites/S_player_small/S_player_small.yy",
+    "name":"S_player_new",
+    "path":"sprites/S_player_new/S_player_new.yy",
   },
   "spriteMaskId":null,
   "visible":true,

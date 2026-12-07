@@ -3,7 +3,7 @@ height = 0;
 
 //op stands for option
 op_border = 5; //the offset that everything will be from the edges of the menu
-op_space = 10; //how far apart options will be
+op_space = 15; //how far apart options will be
 
 position = 0;
 //root menu
