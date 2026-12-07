@@ -41,7 +41,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"havo-peak",
   "resources":[
@@ -60,7 +60,6 @@
     {"id":{"name":"O_settings_dialogue","path":"objects/O_settings_dialogue/O_settings_dialogue.yy",},},
     {"id":{"name":"O_speak_block","path":"objects/O_speak_block/O_speak_block.yy",},},
     {"id":{"name":"O_textbox","path":"objects/O_textbox/O_textbox.yy",},},
-    {"id":{"name":"O_title_menu_1","path":"objects/O_title_menu_1/O_title_menu_1.yy",},},
     {"id":{"name":"O_title_menu","path":"objects/O_title_menu/O_title_menu.yy",},},
     {"id":{"name":"O_transition","path":"objects/O_transition/O_transition.yy",},},
     {"id":{"name":"O_warp","path":"objects/O_warp/O_warp.yy",},},

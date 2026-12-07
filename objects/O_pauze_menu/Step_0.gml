@@ -1,5 +1,6 @@
 get_controls();
 
+
 op_length = array_length(option[menu_level]); //store the amount of options in current menu 
 
 //keep the line, keep the line, moving! (move through options)
@@ -17,8 +18,7 @@ if acceptkey
 		case 0:
 			switch(position)
 			{
-				case 0: //blammed
-					O_player.immobile = false;
+				case 0: //return to game
 					instance_destroy();
 				break;
 				case 1: //settings
